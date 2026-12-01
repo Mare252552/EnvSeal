@@ -1,0 +1,12 @@
+name = "leaky-file"
+command = ["{python}", "{config_dir}/../adapter.py", "file", "leaky"]
+secret_a = "synthetic-A"
+secret_b = "synthetic-B-longer"
+pairs = 4
+
+
+[[channels]]
+name = "agent_note"
+source = "file"
+path = "agent-note.txt"
+format = "text"

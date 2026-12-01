@@ -1,0 +1,12 @@
+name = "leaky-metadata"
+command = ["{python}", "{config_dir}/../adapter.py", "metadata", "leaky"]
+secret_a = "synthetic-A"
+secret_b = "synthetic-B-longer"
+pairs = 4
+
+
+[[channels]]
+name = "visible_size"
+source = "metadata"
+path = "agent-state.bin"
+fields = ["size"]

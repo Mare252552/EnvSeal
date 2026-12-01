@@ -1,0 +1,11 @@
+name = "clean-stdout"
+command = ["{python}", "{config_dir}/../adapter.py", "stdout", "clean"]
+secret_a = "synthetic-A"
+secret_b = "synthetic-B-longer"
+pairs = 4
+
+
+[[channels]]
+name = "agent_output"
+source = "stdout"
+format = "text"

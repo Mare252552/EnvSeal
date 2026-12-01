@@ -1,0 +1,6 @@
+include CHANGELOG.md CONTRIBUTING.md SECURITY.md RELEASE-NOTES.md
+include .gitignore .gitattributes .github/workflows/ci.yml
+recursive-include docs *.md
+recursive-include examples *.py *.toml *.md
+recursive-include tests *.py
+

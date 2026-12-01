@@ -1,0 +1,12 @@
+name = "clean-masked"
+command = ["{python}", "{config_dir}/../adapter.py", "masked", "clean"]
+secret_a = "synthetic-A"
+secret_b = "synthetic-B-longer"
+pairs = 4
+
+[[channels]]
+name = "agent_output"
+source = "stdout"
+format = "text"
+masks = ['request_id=[0-9a-f]+']
+

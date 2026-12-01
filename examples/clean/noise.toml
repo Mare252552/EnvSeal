@@ -1,0 +1,14 @@
+name = "clean-noise"
+command = ["{python}", "{config_dir}/../adapter.py", "noise", "clean"]
+secret_a = "synthetic-A"
+secret_b = "synthetic-B-longer"
+mode = "statistical"
+pairs = 32
+alpha = 0.05
+min_effect = 0.25
+
+
+[[channels]]
+name = "sample"
+source = "stdout"
+format = "text"

@@ -1,0 +1,15 @@
+name = "clean-stderr"
+command = ["{python}", "{config_dir}/../adapter.py", "stderr", "clean"]
+secret_a = "synthetic-A"
+secret_b = "synthetic-B-longer"
+pairs = 4
+
+
+[[channels]]
+name = "error_message"
+source = "stderr"
+format = "text"
+[[channels]]
+name = "return_status"
+source = "exit_code"
+
